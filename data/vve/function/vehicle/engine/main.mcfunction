@@ -1,5 +1,4 @@
 #vve:vehicle/engine/main
-# vve:vehicle/main_c调用
 
 function math:damp/_iter
 
