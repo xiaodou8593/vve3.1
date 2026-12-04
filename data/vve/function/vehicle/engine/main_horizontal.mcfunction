@@ -1,5 +1,5 @@
 #vve:vehicle/engine/main_horizontal
-# 水平推进主程序
+# 发动机水平推进主程序
 # 需要传入世界实体为执行者
 
 function math:damp/_iter
