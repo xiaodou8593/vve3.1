@@ -40,7 +40,7 @@ data modify storage math:io sstemp_len set compute default float math:vec/_norm_
 execute store result score vec_x int run compute default float math:vec/_norm_ux 10000
 execute store result score vec_y int run compute default float math:vec/_norm_uy 10000
 execute store result score vec_z int run compute default float math:vec/_norm_uz 10000
-execute if score vec_x int matches 0 if score vec_y int matches 0 if score vec_z int matches 0 run scoreboard players set vec_z int 10000
+execute if score vec_x int matches 0 if score vec_y int matches 0 if score vec_z int matches 0 run function vve:vehicle/regular_vec_zero
 scoreboard players operation nvec_x int *= vec_x int
 scoreboard players operation nvec_y int *= vec_y int
 scoreboard players operation nvec_z int *= vec_z int
