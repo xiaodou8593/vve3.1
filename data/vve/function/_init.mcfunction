@@ -2,7 +2,7 @@
 # 初始化vve3.1
 
 # 初始化模块控制
-function module_control:_init
+execute unless score module_control_inited int matches 1 run function module_control:_init
 
 # 栈帧
 data modify storage vve:io rec set value [{}]
