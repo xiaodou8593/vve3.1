@@ -1,0 +1,37 @@
+{
+	"type":"length",
+	"inputs":[
+		{
+			"type":"from_int",
+			"input":{
+				"type":"score",
+				"target":{
+					"type":"fixed",
+					"name":"quat_high_x"
+				},
+				"score":"int"
+			}
+		},
+		{
+			"type":"from_int",
+			"input":{
+				"type":"score",
+				"target":{
+					"type":"fixed",
+					"name":"quat_high_y"
+				},
+				"score":"int"
+			}
+		},		{
+			"type":"from_int",
+			"input":{
+				"type":"score",
+				"target":{
+					"type":"fixed",
+					"name":"quat_high_z"
+				},
+				"score":"int"
+			}
+		}
+	]
+}
