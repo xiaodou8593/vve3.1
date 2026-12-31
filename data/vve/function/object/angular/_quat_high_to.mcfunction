@@ -13,8 +13,8 @@ execute store result storage math:io xyz[2] double 0.00000001 run scoreboard pla
 execute store result storage math:io xyz[0] double 0.00000001 run compute default float vve:object/angular/_quat_high_sin_fixed
 data modify entity @s Pos set from storage math:io xyz
 execute positioned 0.0 0.0 0.0 facing entity @s feet run rotate @s ~ 0.0
-execute store result score angular_len int run data get entity @s Rotation[0] -34906.585039886591538473815369772
-#execute store result score angular_len int run data get entity @s Rotation[0] -17453.292519943295769236907684886
+#execute store result score angular_len int run data get entity @s Rotation[0] -34906.585039886591538473815369772
+execute store result score angular_len int run data get entity @s Rotation[0] -17453.292519943295769236907684886
 scoreboard players operation angular_len int %= 3141592 int
 execute if score angular_len int matches 1570796.. run scoreboard players remove angular_len int 3141592
 scoreboard players set sstemp_sign int 1
